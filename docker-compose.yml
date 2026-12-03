@@ -1,0 +1,8 @@
+services:
+  app:
+    image: twinproduction/gatus:v5.14.0
+    ports:
+      - "10640:8080"
+    volumes:
+      - ./app-data:/config
+    restart: unless-stopped
